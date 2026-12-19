@@ -136,6 +136,13 @@ const PROJECT_META: ProjectMeta[] = [
     sprite: ["/images/rex/rex_kid_wave.png", "/images/rex/rex_kid_wave2.png"],
   },
   {
+    descriptionIndex: 11,
+    title: "Padrón Infantil (ISSSTE-style preview)",
+    subtitle: "Security-first · React · Express · MariaDB",
+    stack: ["Node.js", "Express", "React", "MariaDB", "AES-256-GCM", "Argon2", "JWT"],
+    repoUrl: "https://github.com/sant-mell/ISSSTE-react-admin",
+  },
+  {
     descriptionIndex: 5,
     title: "DFA Lexer / Compiler",
     subtitle: "Python · Automata Theory",

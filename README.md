@@ -38,6 +38,7 @@ Live site: https://sant-mell.github.io  ·  CV: [`/cv.pdf`](public/cv.pdf)  ·  
 
 | Project | Tech | Repo / link |
 | --- | --- | --- |
+| Padrón Infantil, ISSSTE-style preview (TC2007B) | React, Refine, Express 5, MariaDB; AES-256-GCM field encryption, Argon2, HttpOnly JWT cookies, row-level access control | [`ISSSTE-react-admin`](https://github.com/sant-mell/ISSSTE-react-admin) (non-governmental academic preview, fictitious data) |
 | IoT Smart Parking System | ESP32, C++, MQTT, ThingSpeak, Python | [`smart-parking-iot`](https://github.com/sant-mell/smart-parking-iot) |
 | DT Construct ICS (freelance) | Vanilla HTML/CSS/JS, Leaflet | [`dt-website`](https://github.com/sant-mell/dt-website) · [dtc-ingenieria.com](https://dtc-ingenieria.com) |
 | Parallel DFA Syntax Highlighter | Python, automata theory, multiprocessing | [`parallel-syntax-highlighter`](https://github.com/sant-mell/parallel-syntax-highlighter) |
