@@ -114,6 +114,19 @@ type ProjectMeta = Omit<Project, "description"> & { descriptionIndex: number };
 
 const PROJECT_META: ProjectMeta[] = [
   {
+    descriptionIndex: 12,
+    title: "Independence Dossier (GAR-LCIA Hackathon)",
+    subtitle: "Cybersecurity · International arbitration · Private repo, in progress",
+    stack: ["Python", "JavaScript", "Threat modeling", "SHA-256 hash chain", "GLEIF API", "Local-first"],
+  },
+  {
+    descriptionIndex: 11,
+    title: "Padrón Infantil (ISSSTE-style preview)",
+    subtitle: "Security-first · React · Express · MariaDB",
+    stack: ["Node.js", "Express", "React", "MariaDB", "AES-256-GCM", "Argon2", "JWT"],
+    repoUrl: "https://github.com/sant-mell/ISSSTE-react-admin",
+  },
+  {
     descriptionIndex: 10,
     title: "Shadow Sensei (Hack-Nation 2026)",
     subtitle: "Hackathon · ElevenLabs · React · FastAPI",
@@ -134,13 +147,6 @@ const PROJECT_META: ProjectMeta[] = [
       { value: "2", key: "daysToBuild" },
     ],
     sprite: ["/images/rex/rex_kid_wave.png", "/images/rex/rex_kid_wave2.png"],
-  },
-  {
-    descriptionIndex: 11,
-    title: "Padrón Infantil (ISSSTE-style preview)",
-    subtitle: "Security-first · React · Express · MariaDB",
-    stack: ["Node.js", "Express", "React", "MariaDB", "AES-256-GCM", "Argon2", "JWT"],
-    repoUrl: "https://github.com/sant-mell/ISSSTE-react-admin",
   },
   {
     descriptionIndex: 5,
@@ -218,21 +224,6 @@ const PROJECT_META: ProjectMeta[] = [
       { value: "0", key: "frameworks" },
       { value: "3", key: "levels" },
     ],
-  },
-  {
-    descriptionIndex: 6,
-    title: "Next.js Portfolio",
-    subtitle: "Next.js 16 · React 19",
-    stack: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS 4"],
-    repoUrl: "https://github.com/sant-mell/sant-mell.github.io",
-    stats: [{ value: "4", key: "languages" }],
-  },
-  {
-    descriptionIndex: 7,
-    title: "React-Admin Studies (TC2007B)",
-    subtitle: "React-Admin · Work in Progress",
-    stack: ["React 19", "TypeScript", "react-admin", "Material UI", "Vite"],
-    repoUrl: "https://github.com/sant-mell/react-admin-studies",
   },
 ];
 
