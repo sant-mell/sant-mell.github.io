@@ -121,10 +121,12 @@ const PROJECT_META: ProjectMeta[] = [
   },
   {
     descriptionIndex: 11,
-    title: "Padrón Infantil (ISSSTE-style preview)",
+    title: "Padrón Infantil (ISSSTE)",
     subtitle: "Security-first · React · Express · MariaDB",
     stack: ["Node.js", "Express", "React", "MariaDB", "AES-256-GCM", "Argon2", "JWT"],
     repoUrl: "https://github.com/sant-mell/ISSSTE-react-admin",
+    liveUrl: "https://sant-mell.github.io/ISSSTE-react-admin/",
+    liveKind: "site",
   },
   {
     descriptionIndex: 10,
@@ -202,7 +204,7 @@ const PROJECT_META: ProjectMeta[] = [
   },
   {
     descriptionIndex: 3,
-    title: "The Fool's Descent (TC2005B)",
+    title: "The Fool's Descent",
     subtitle: "JavaScript · Node · MySQL",
     stack: ["JavaScript", "HTML5 Canvas", "Node.js / Express", "MySQL", "Git"],
     repoUrl: "https://github.com/sant-mell/videoGame-TC2005B.501",

@@ -39,12 +39,12 @@ Live site: https://sant-mell.github.io  ·  CV: [`/cv.pdf`](public/cv.pdf)  ·  
 | Project | Tech | Repo / link |
 | --- | --- | --- |
 | Independence Dossier, GAR-LCIA Hackathon (in progress) | Python standard library, vanilla JS; local-first threat model, Host/Origin checks against DNS rebinding, decoy lookups to GLEIF, SHA-256 hash-chained record, AI that only proposes | Private repository, not yet public |
-| Padrón Infantil, ISSSTE-style preview (TC2007B) | React, Refine, Express 5, MariaDB; AES-256-GCM field encryption, Argon2, HttpOnly JWT cookies, row-level access control | [`ISSSTE-react-admin`](https://github.com/sant-mell/ISSSTE-react-admin) (non-governmental academic preview, fictitious data) |
+| Padrón Infantil (ISSSTE) | React, Refine, Express 5, MariaDB; AES-256-GCM field encryption, Argon2, HttpOnly JWT cookies, row-level access control | [`ISSSTE-react-admin`](https://github.com/sant-mell/ISSSTE-react-admin) [live preview](https://sant-mell.github.io/ISSSTE-react-admin/). Developed together with the ISSSTE and under evaluation for real government implementation; this public build is non-official, fictitious data |
 | IoT Smart Parking System | ESP32, C++, MQTT, ThingSpeak, Python | [`smart-parking-iot`](https://github.com/sant-mell/smart-parking-iot) |
 | DT Construct ICS (freelance) | Vanilla HTML/CSS/JS, Leaflet | [`dt-website`](https://github.com/sant-mell/dt-website) · [dtc-ingenieria.com](https://dtc-ingenieria.com) |
 | Parallel DFA Syntax Highlighter | Python, automata theory, multiprocessing | [`parallel-syntax-highlighter`](https://github.com/sant-mell/parallel-syntax-highlighter) |
-| The Fool's Descent (TC2005B) | JavaScript, HTML5 Canvas, Node/Express, MySQL | [`videoGame-TC2005B.501`](https://github.com/sant-mell/videoGame-TC2005B.501) |
-| Breakout (TC2005B) | JavaScript, HTML5 Canvas, custom engine | [`myTC2005B`](https://github.com/sant-mell/myTC2005B) · [play in browser](https://sant-mell.github.io/myTC2005B/Videojuegos/Breakout/breakout.html) |
+| The Fool's Descent | JavaScript, HTML5 Canvas, Node/Express, MySQL | [`videoGame-TC2005B.501`](https://github.com/sant-mell/videoGame-TC2005B.501) |
+| Breakout | JavaScript, HTML5 Canvas, custom engine | [`myTC2005B`](https://github.com/sant-mell/myTC2005B) · [play in browser](https://sant-mell.github.io/myTC2005B/Videojuegos/Breakout/breakout.html) |
 | Aquaroute (START Hack) | SaaS, weighted Dijkstra, satellite data | [LinkedIn writeup](https://www.linkedin.com/posts/santiago-aguilar-b1702a270_starthackmexico-tecdemonterrey-lovable-ugcPost-7429695225133957120-GuHB/) |
 | Next.js Portfolio | Next.js 16, React 19, Tailwind 4 | This site. |
 
