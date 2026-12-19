@@ -3,6 +3,7 @@
 import {
   Fragment,
   useEffect,
+  useId,
   useRef,
   useState,
   type ComponentType,
@@ -86,6 +87,8 @@ interface Project {
   benchmark?: boolean;
   /** Ordered stages of a data-flow pipeline, drawn as a compact diagram. */
   pipeline?: string[];
+  /** Mermaid flowchart, for cards with no repo or demo link to open. */
+  diagram?: string;
   /** Bold impact figures (value + a statLabels key) shown instead of tech chips.
    * A word rather than a number goes in `valueKey` so it gets translated too. */
   stats?: { value?: string; valueKey?: string; key: string }[];
@@ -484,6 +487,61 @@ function PipelineDiagram({ stages }: { stages: string[] }) {
 }
 
 /* ----------------------------------------------------------------------------
+ * Mermaid flowchart (cards with nothing to open: the diagram does the talking)
+ * ------------------------------------------------------------------------- */
+
+let mermaidLoader: Promise<typeof import("mermaid").default> | null = null;
+
+function loadMermaid() {
+  mermaidLoader ??= import("mermaid").then(({ default: mermaid }) => {
+    mermaid.initialize({
+      startOnLoad: false,
+      securityLevel: "strict",
+      theme: "base",
+      fontFamily: "ui-sans-serif, system-ui, sans-serif",
+      themeVariables: {
+        background: "transparent",
+        primaryColor: "#27272a",
+        primaryTextColor: "#e4e4e7",
+        primaryBorderColor: "#52525b",
+        lineColor: "#a1a1aa",
+        edgeLabelBackground: "#18181b",
+        fontSize: "13px",
+      },
+      flowchart: { curve: "basis", padding: 10, nodeSpacing: 22, rankSpacing: 26, useMaxWidth: true },
+    });
+    return mermaid;
+  });
+  return mermaidLoader;
+}
+
+function MermaidDiagram({ chart, label }: { chart: string; label: string }) {
+  const ref = useRef<HTMLDivElement>(null);
+  const id = useId().replace(/[^a-zA-Z0-9]/g, "");
+  useEffect(() => {
+    let live = true;
+    loadMermaid()
+      .then((mermaid) => mermaid.render(`mermaid-${id}-${Date.now()}`, chart))
+      .then(({ svg }) => {
+        // The source is our own fixed text and Mermaid runs in strict mode, so its SVG is safe to insert.
+        if (live && ref.current) ref.current.innerHTML = svg;
+      })
+      .catch(() => {});
+    return () => {
+      live = false;
+    };
+  }, [chart, id]);
+  return (
+    <div
+      ref={ref}
+      role="img"
+      aria-label={label}
+      className="mt-4 min-h-24 rounded-lg border border-black/10 bg-black/[0.03] p-3 dark:border-white/10 dark:bg-white/[0.04] [&_svg]:mx-auto [&_svg]:h-auto [&_svg]:max-w-full"
+    />
+  );
+}
+
+/* ----------------------------------------------------------------------------
  * Impact stats (bold figures that replace the tech-chip row)
  * ------------------------------------------------------------------------- */
 
@@ -642,6 +700,7 @@ export default function Home() {
   const projects: Project[] = PROJECT_META.map(({ descriptionIndex, ...p }) => ({
     ...p,
     description: t.projectDescriptions[descriptionIndex],
+    diagram: t.projectDiagrams[descriptionIndex],
   }));
   const experiences: Experience[] = EXPERIENCE_META.map((e, i) => ({
     ...e,
@@ -742,6 +801,7 @@ export default function Home() {
                     />
                   )}
                   {project.pipeline && <PipelineDiagram stages={project.pipeline} />}
+                  {project.diagram && <MermaidDiagram chart={project.diagram} label={project.title} />}
                   {project.stats && (
                     <ImpactStats
                       stats={project.stats.map((s) => ({
