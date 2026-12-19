@@ -212,6 +212,7 @@ export const translations: Record<Locale, Dict> = {
       },
     ],
     certNames: [
+      "Participant, Ignite Bootcamp: Idea to Plan (Mexico)",
       "Participant, Hack-Nation 7th Global AI Hackathon",
       "Overall Winner, Ideathon Teletón 2026",
       "Networking Academy Learn-A-Thon 2025",
@@ -411,6 +412,7 @@ export const translations: Record<Locale, Dict> = {
       },
     ],
     certNames: [
+      "Participante, Ignite Bootcamp: Idea to Plan (México)",
       "Participante, Hack-Nation 7th Global AI Hackathon",
       "Primer lugar general, Ideathon Teletón 2026",
       "Networking Academy Learn-A-Thon 2025",
@@ -613,6 +615,7 @@ export const translations: Record<Locale, Dict> = {
       },
     ],
     certNames: [
+      "Participante, Ignite Bootcamp: Idea to Plan (México)",
       "Participante, Hack-Nation 7th Global AI Hackathon",
       "Vencedor geral, Ideathon Teletón 2026",
       "Networking Academy Learn-A-Thon 2025",
@@ -815,6 +818,7 @@ export const translations: Record<Locale, Dict> = {
       },
     ],
     certNames: [
+      "Deelnemer, Ignite Bootcamp: Idea to Plan (Mexico)",
       "Deelnemer, Hack-Nation 7th Global AI Hackathon",
       "Hoofdprijs, Ideathon Teletón 2026",
       "Networking Academy Learn-A-Thon 2025",

@@ -301,6 +301,12 @@ interface Certification {
 
 const CERT_META: Omit<Certification, "name">[] = [
   {
+    issuer: "Wadhwani Foundation",
+    issuerUrl: "https://wadhwanifoundation.org",
+    date: "Dec 2026",
+    url: "/certificates/wadhwani-ignite-bootcamp-idea-to-plan.pdf",
+  },
+  {
     issuer: "Hack-Nation, Global AI Hackathon",
     issuerUrl: "https://hack-nation.ai",
     date: "Oct 2026",
