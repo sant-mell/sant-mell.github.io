@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     template: "%s | Santiago Aguilar Mello",
   },
   description:
-    "Multicultural Computer Science (ITC) student at Tec de Monterrey, Campus Santa Fe, building embedded/IoT systems, full-stack apps, parallel software, and financial data models in SQL and Power BI. Native Portuguese and Spanish, English C1. Currently pursuing the Cisco CCNA and cybersecurity.",
+    "Multicultural Computer Science (ITC) student at Tec de Monterrey, Campus Santa Fe, building embedded/IoT systems, full-stack apps, parallel software, and financial data models in SQL and Power BI. Native Portuguese and Spanish, English C2. Currently pursuing the Cisco CCNA and cybersecurity.",
   keywords: [
     "Santiago Aguilar Mello",
     "software engineer",
