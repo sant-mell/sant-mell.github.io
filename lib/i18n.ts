@@ -231,7 +231,7 @@ export const translations: Record<Locale, Dict> = {
       { label: "University GPA", detail: "out of 100, Tec de Monterrey" },
       { label: "IB Diploma", detail: "Excellence in English" },
       { label: "Expected Graduation", detail: "May 2028, B.S. Computer Science (ITC). Degree conferral Jun/Jul 2028." },
-      { label: "Languages", detail: "two native, English C1, Dutch A1" },
+      { label: "Languages", detail: "two native, English C2, Dutch A1" },
     ],
     skillTitles: ["Languages", "Systems & Networking", "Tools & Web"],
     coursework: [
@@ -272,7 +272,7 @@ export const translations: Record<Locale, Dict> = {
     languageBadges: [
       "Portuguese, Native",
       "Spanish, Native",
-      "English, C1",
+      "English, C2",
       "Dutch, A1",
     ],
   },
@@ -439,7 +439,7 @@ export const translations: Record<Locale, Dict> = {
         label: "Graduación prevista",
         detail: "Mayo de 2028, Lic. en Tecnologías Computacionales (ITC). Titulación jun/jul 2028.",
       },
-      { label: "Idiomas", detail: "dos nativos, inglés C1, neerlandés A1" },
+      { label: "Idiomas", detail: "dos nativos, inglés C2, neerlandés A1" },
     ],
     skillTitles: ["Lenguajes", "Sistemas y redes", "Herramientas y web"],
     coursework: [
@@ -480,7 +480,7 @@ export const translations: Record<Locale, Dict> = {
     languageBadges: [
       "Portugués, nativo",
       "Español, nativo",
-      "Inglés, C1",
+      "Inglés, C2",
       "Neerlandés, A1",
     ],
   },
@@ -647,7 +647,7 @@ export const translations: Record<Locale, Dict> = {
         label: "Formatura prevista",
         detail: "Maio de 2028, Bacharelado em Ciência da Computação (ITC). Colação de grau jun/jul 2028.",
       },
-      { label: "Idiomas", detail: "dois nativos, inglês C1, neerlandês A1" },
+      { label: "Idiomas", detail: "dois nativos, inglês C2, neerlandês A1" },
     ],
     skillTitles: ["Linguagens", "Sistemas e redes", "Ferramentas e web"],
     coursework: [
@@ -688,7 +688,7 @@ export const translations: Record<Locale, Dict> = {
     languageBadges: [
       "Português, nativo",
       "Espanhol, nativo",
-      "Inglês, C1",
+      "Inglês, C2",
       "Neerlandês, A1",
     ],
   },
@@ -855,7 +855,7 @@ export const translations: Record<Locale, Dict> = {
         label: "Verwachte afstuderen",
         detail: "Mei 2028, Bachelor Informatica (ITC). Diploma-uitreiking jun/jul 2028.",
       },
-      { label: "Talen", detail: "twee moedertalen, Engels C1, Nederlands A1" },
+      { label: "Talen", detail: "twee moedertalen, Engels C2, Nederlands A1" },
     ],
     skillTitles: ["Programmeertalen", "Systemen en netwerken", "Tools en web"],
     coursework: [
@@ -896,7 +896,7 @@ export const translations: Record<Locale, Dict> = {
     languageBadges: [
       "Portugees, moedertaal",
       "Spaans, moedertaal",
-      "Engels, C1",
+      "Engels, C2",
       "Nederlands, A1",
     ],
   },
